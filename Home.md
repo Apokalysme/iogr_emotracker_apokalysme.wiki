@@ -15,6 +15,8 @@
 
 # Sommaire / Summary
 
+Tout d'abord / First of all : Installation
+
 ## French pages
 
 * Tracker d'Items (à venir)
