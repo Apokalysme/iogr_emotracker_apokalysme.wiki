@@ -19,7 +19,7 @@ Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_
 
 ## French pages
 
-* Tracker d'Items (à venir)
+* [Tracker d'Items](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Tracker-d'Items)
 * Tracker sur Carte (à venir)
 
 ## English pages
