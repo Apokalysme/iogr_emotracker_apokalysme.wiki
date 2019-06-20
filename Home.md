@@ -15,7 +15,7 @@
 
 # Sommaire / Summary
 
-Tout d'abord / First of all : Installation
+Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Installation)
 
 ## French pages
 
