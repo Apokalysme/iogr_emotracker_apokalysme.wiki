@@ -107,4 +107,4 @@
 
 <p>Prenez le temps de tester pour bien comprendre comment fonctionne ce tracker.
 
-<p>Si toutefois vous avez la moindre question, n'hésitez pas à la poser sur le discord Illusion of Gaia Randomizer, dans le canal #tracker.
+<p>Si toutefois vous avez la moindre question, n'hésitez pas à la poser sur les discords d'EmoTracker (canal #pack-support) ou d'Illusion of Gaia Randomizer (canal #tracker).
