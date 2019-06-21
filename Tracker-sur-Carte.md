@@ -16,6 +16,7 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 ## Configurations
 
 <p>Le Tracker sur Carte vous permet de suivre les objets que vous pouvez collecter, mais aussi les Portails de Gaia qui peuvent vous donner les Pouvoirs de Paul et Chrysaor (Will et Freedan). De ce fait, vous pouvez cliquer sur le portail situé dans cette partie pour configurer la visibilité des Portails de Gaia sur la Carte :
+
 * Portail éteint : aucun affichage des Portails de Gaia sur la Carte
 
 ![Configurations des portails - Off](https://ucb9f4a3288b4c9ce9bd95c94438.previews.dropboxusercontent.com/p/thumb/AAe41SYl_Uf1LoHMtjS19Zj6Db6CvwK-q4QPEyn003b8TdG3NonMvND-Vaw3PRSiVqqteVVAJmcd2wAEcX7TssRWi-zz6uwYEVHZ6-4gD5ydXaPQlaExyhCDKrKeynDDLyY9lwmzIL4wGplRxirfNi0gKCVciaTq01IX08TspDUASnjh7sbxPyYlEkmDkKFSyT-zwvQ6rjcYjTvF_yCAEDu64OGVo3HHCbxhEu5ooSot7Zri0hPw-IAmFtvIqRG4Fdr4PVlyLFoWFnJsv3uU89tlXTxsXtkFpAnzxJ6WIpKPr017lF4KT5nc-2UmdAh_ENtq4p9Y77E8rHvFecnp1mrTaszSDdGIyxUpU-vKPSOa44EqMW14vI59yx6OlhszkFk/p.png?fv_content=true&size_mode=5)
