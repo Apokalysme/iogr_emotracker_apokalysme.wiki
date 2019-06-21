@@ -1,5 +1,9 @@
 # Installation
 
+# Table of Contents
+1. [EmoTracker (FR)](#emotracker (fr))
+2. [EmoTracker (EN)](#emotracker (en))
+
 ## EmoTracker (FR)
 
 * Dans EmoTracker, cliquez sur le nuage (avec la flèche vers le bas) en haut de la fenêtre
