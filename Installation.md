@@ -1,8 +1,8 @@
 # Installation
 
 # Table of Contents
-1. [EmoTracker (FR)](#emotracker (fr))
-2. [EmoTracker (EN)](#emotracker (en))
+1. [EmoTracker (FR)](#emotracker-fr)
+2. [EmoTracker (EN)](#emotracker-en)
 
 ## EmoTracker (FR)
 
