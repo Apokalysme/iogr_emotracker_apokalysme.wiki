@@ -36,6 +36,7 @@ The Item Tracker doesn't change, you get more info about it in the [Item Tracker
 ![Portals](https://uc11d92d12453506e4255b128650.previews.dropboxusercontent.com/p/thumb/AAdDGMQ-8BwFwFz7IgKwtDZMBAVIF0tGh-lcHiqequOBUPeZSi6BGp9GdPtT3x1AFq0B768WLIxr-av9gwj5mIV5cb2eZrd5F7nvYDy80FgwPIge2EDVjiGfqxnsLffkF9TSBVWJbo969RdGWWlG3dMKjOruEgXszaTt0qhC0JdFuA-1SVYZyuLCFRzTKsoqWe1Hj5YhNSTa8b8JsOIhpL6V8hNdumhnqKI2B7SqBCEY6bWmjC613jhiEmg0JCIt929PlBZoVLjOiuShmdLR1HPcxbKb1EmpBVN9nXHBextfTBTXYi2Av1VvES5DfoB-5vgreFas6OhHpzWNe9ih7W5Q31tyVTIqONJhNz4C-Rg0xumOvzAsSi7owhxms8eY7UI/p.png?fv_content=true&size_mode=5)
 
 <p> The square colours are classified by the availability rules of each location:
+
 * Orange: Some of the content is accessible
 * Yellow: Some of the content is accessible in logic, but more is accessible by using a "sequence break" (glitch, for example)
 * Green: All the content is accessible

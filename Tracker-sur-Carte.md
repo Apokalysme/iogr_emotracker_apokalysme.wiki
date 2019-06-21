@@ -38,6 +38,7 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 ![Affichage des portails](https://uc11d92d12453506e4255b128650.previews.dropboxusercontent.com/p/thumb/AAdDGMQ-8BwFwFz7IgKwtDZMBAVIF0tGh-lcHiqequOBUPeZSi6BGp9GdPtT3x1AFq0B768WLIxr-av9gwj5mIV5cb2eZrd5F7nvYDy80FgwPIge2EDVjiGfqxnsLffkF9TSBVWJbo969RdGWWlG3dMKjOruEgXszaTt0qhC0JdFuA-1SVYZyuLCFRzTKsoqWe1Hj5YhNSTa8b8JsOIhpL6V8hNdumhnqKI2B7SqBCEY6bWmjC613jhiEmg0JCIt929PlBZoVLjOiuShmdLR1HPcxbKb1EmpBVN9nXHBextfTBTXYi2Av1VvES5DfoB-5vgreFas6OhHpzWNe9ih7W5Q31tyVTIqONJhNz4C-Rg0xumOvzAsSi7owhxms8eY7UI/p.png?fv_content=true&size_mode=5)
 
 <p> La couleur des carrés indiquent l'accessibilité de ce qu'il y a dans les différents endroits :
+
 * orange : une partie du contenu est accessible
 * jaune : une partie du contenu est accessible en logique, une autre l'est si vous utilisez un "sequence break" (glitch, par exemple)
 * vert : tous le contenu est accessible
