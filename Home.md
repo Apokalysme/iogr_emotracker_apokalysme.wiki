@@ -19,10 +19,10 @@ Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_
 
 ## French pages
 
-* [Tracker d'Items](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Tracker-d'Items)
+* [Tracker d'Items](Tracker-d'Items)
 * Tracker sur Carte (à venir)
 
 ## English pages
 
-* [Tracker d'Items](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Item%20Tracker)
+* [Tracker d'Items](https://github.com/Ninban/iogr_emotracker_apokalysme/wiki/Item%20Tracker)
 * Map Tracker (upcoming)
