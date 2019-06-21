@@ -2,12 +2,13 @@
 
 ## Organisation du Tracker
 
-![Organisation de l'Item Tracker](https://uc388b9b5a002c2b06577fe84332.previews.dropboxusercontent.com/p/thumb/AAdDTJfToZiRLnguJAHUIJ0m8Vy5dnqgm0_LbnkTjlDjmw9qefQ3Xxcr8YNEUxJUIVgBuU96NOvEYJHPRdEfnbIvhd_GmnpCFj7qBrgoQjD5Wd3zL1deWZqJtStQJTWV9xkx3o-tqYvmBEZUjHei_3C-HpmFir192nthAbH1hXJFkstLsHmEyiC2yLDSePKGH1zaO8JQDTcAMTAZAjVOJfs81JrO9OL59dLtDPX9xPzhbN5v4u5U2RPYoPe9a-KBifz7nuXa6JGpgVPSrRenMzBiJ8n2CN3OiJ996wCBlDoPyFdrFI0u-ZlBVkONajQ5mDwRYCKCBbXPbarO9qMKYX9F5siMlrOliQWN6m_mZkYjOIBJLtiWvAl2hYk3b4HPzeo/p.png?fv_content=true&size_mode=5)
-1. Objets de progression
-2. Hieroglyphes
-3. Compétences
+1. [Objets](#les-objets)
+2. [Hieroglyphes](#les-hieroglyphes)
+3. [Compétences](#les-competences)
 4. Consommables
-5. Objectifs
+5. [Objectifs](#les-objectifs)
+
+![Organisation de l'Item Tracker](https://uc388b9b5a002c2b06577fe84332.previews.dropboxusercontent.com/p/thumb/AAdDTJfToZiRLnguJAHUIJ0m8Vy5dnqgm0_LbnkTjlDjmw9qefQ3Xxcr8YNEUxJUIVgBuU96NOvEYJHPRdEfnbIvhd_GmnpCFj7qBrgoQjD5Wd3zL1deWZqJtStQJTWV9xkx3o-tqYvmBEZUjHei_3C-HpmFir192nthAbH1hXJFkstLsHmEyiC2yLDSePKGH1zaO8JQDTcAMTAZAjVOJfs81JrO9OL59dLtDPX9xPzhbN5v4u5U2RPYoPe9a-KBifz7nuXa6JGpgVPSrRenMzBiJ8n2CN3OiJ996wCBlDoPyFdrFI0u-ZlBVkONajQ5mDwRYCKCBbXPbarO9qMKYX9F5siMlrOliQWN6m_mZkYjOIBJLtiWvAl2hYk3b4HPzeo/p.png?fv_content=true&size_mode=5)
 
 ## Les objets
 
