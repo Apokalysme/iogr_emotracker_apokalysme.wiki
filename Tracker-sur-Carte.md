@@ -6,6 +6,7 @@
 2. [Configurations](#configurations)
 3. [Carte](#Carte)
 4. [Lieux épinglés](#lieux-epingles)
+
 ![Organisation du Tracker sur Carte](https://uca74cc7c7ce301e623683d67375.previews.dropboxusercontent.com/p/thumb/AAcPJNa_8JDAq1eGIR-zvUzJ2AdZsIqwbiYMvNgAoFMxPqBSkh0Ek55DzAVTXlKvk99GNJxVJgrujglDNyZOeekdXrgLjz3uwwQvLAiCvfNJTburipDQtHAA81Cd1RNAQEQ8Wm6AyI6k8sjR1ftwym6pdxOSxZKp9S-kBubddahKsbzofOZtxEWTu3WNpLakxVBL-ZQYt8K-UrE2b8Jviy2QWP8NqaI3y4PH_NnFI8nt5UePAdNXFbpm6o_fyNRKL6R2GB2h8GD3BGuJu2BX0S3JeeDvAbA84gXosjSmWOuvXpvut35QgB5JHlEZYnj20Nvoqt6FQN0BGS1An-GPUhRIEuWpW_R6FnblZW1k7EG-J0KKEdAM9Df_nMy6y7rY_B0/p.png?size=2048x1536&size_mode=3)
 
 ## Tracker d'Items
@@ -16,10 +17,13 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 
 <p>Le Tracker sur Carte vous permet de suivre les objets que vous pouvez collecter, mais aussi les Portails de Gaia qui peuvent vous donner les Pouvoirs de Paul et Chrysaor (Will et Freedan). De ce fait, vous pouvez cliquer sur le portail situé dans cette partie pour configurer la visibilité des Portails de Gaia sur la Carte :
 * Portail éteint : aucun affichage des Portails de Gaia sur la Carte
+
 ![Configurations des portails - Off](https://ucb9f4a3288b4c9ce9bd95c94438.previews.dropboxusercontent.com/p/thumb/AAe41SYl_Uf1LoHMtjS19Zj6Db6CvwK-q4QPEyn003b8TdG3NonMvND-Vaw3PRSiVqqteVVAJmcd2wAEcX7TssRWi-zz6uwYEVHZ6-4gD5ydXaPQlaExyhCDKrKeynDDLyY9lwmzIL4wGplRxirfNi0gKCVciaTq01IX08TspDUASnjh7sbxPyYlEkmDkKFSyT-zwvQ6rjcYjTvF_yCAEDu64OGVo3HHCbxhEu5ooSot7Zri0hPw-IAmFtvIqRG4Fdr4PVlyLFoWFnJsv3uU89tlXTxsXtkFpAnzxJ6WIpKPr017lF4KT5nc-2UmdAh_ENtq4p9Y77E8rHvFecnp1mrTaszSDdGIyxUpU-vKPSOa44EqMW14vI59yx6OlhszkFk/p.png?fv_content=true&size_mode=5)
 * Portail avec l'icone des ennemis : affichage des Portails de Gaia présents dans les donjons
+
 ![Configurations des portails - Dungeons](https://uce8e89d9d1a882f5bec75ad98b9.previews.dropboxusercontent.com/p/thumb/AAcseKwmSzD6MQoi1pAPwP9lz75Sl__ETBDQV41idwOZjJAOs3rgwnUiNvBW_sdtXG-tljDMgbeDADSoN8xREMWpf9PDBkzcPhn6h2zQcyQleky74S2FYusszXGHKc0oq3iv8inQpCptEbr0g9fdBw6N6mmQIKqXwjVhOV0U827JKrs5EV8_Aa5IdRLpSdTQ50E94xeMTfS0_vOrnaXTsOYa08jD5MW5pgPX9eWSsMFYBFyUVdEwntaNs7bQC5-cXH98hrnk-2gIY5JrrK2iDyqdxpQbpv0lM2mthBAgTmBQ3EOo7nU2putWGAFd7UVZ6yaAv82p54gLCABDZg8MLSzZJ2sHjMv2F1aAcW3jw80fJPt7hWbGeabRkXWocPS8dMU/p.png?fv_content=true&size_mode=5)
 * Portail avec une étoile (configuration par défaut) : affichage de tous les Portails de Gaia
+
 ![Configurations des portails - All](https://ucf1fb67a5f8c594f4e2a68e9bb7.previews.dropboxusercontent.com/p/thumb/AAd67cKXBDetJp_WgjRoM1WnnXs1GgK-rp-vUCRUZ_x3xpJ600bnILCzPdm7HRikFI8H5M1r1uAS6rqGnDDBsnFqJ6ZPHkazOnbGwgbFe_uGRxK7am1D7x0jIV9fEBuC_MhYPlJVrXp77JRB9-jyP4SATsfw26QC-JV-YWQ1IyXmWl_fK7Ert1zX5oD8vyrhA4-LlaZMBC0-hdQNwuigxFtzCquV4OXo_d44amI5ZMrOE0h9Jo6wormyA4wnWkUhDRQA0LqWb6QYy2RphuVU-Yt1teMJ2N6UZM85vP4tYtFqnyyvTYEbawSPvf60SE3PHJsf4BZZYZyoL4m6xe2DH2zbSZa8bE8DszfuHtGUcWPMQThd8lNdUAIz_p9VDRRtZ9A/p.png?fv_content=true&size_mode=5)
 
 ## Carte
