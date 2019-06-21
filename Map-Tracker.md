@@ -2,7 +2,6 @@
 
 ## Tracker organization
 
-![Map Tracker Organization]
 1. [Item Tracker](#Item-Tracker)
 2. [Configurations](#configurations)
 3. [Map](#Map)
