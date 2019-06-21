@@ -15,14 +15,14 @@
 
 # Sommaire / Summary
 
-Tout d'abord / First of all : [Installation](Installation)
+Tout d'abord / First of all : [Installation](Installation.md)
 
 ## French pages
 
-* [Tracker d'Items](Tracker-d'Items)
-* [Tracker sur Carte](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Tracker-sur-Carte)
+* [Tracker d'Items](Tracker-d'Items.md)
+* [Tracker sur Carte](Tracker-sur-Carte.md)
 
 ## English pages
 
-* [Item Tracker](Item%20Tracker)
-* Map Tracker (upcoming)
+* [Item Tracker](Item%20Tracker.md)
+* [Map Tracker](Map-Tracker.md)
