@@ -3,7 +3,7 @@
 ## Tracker organization
 
 ![Map Tracker Organization]
-1. [Item Tracker](#Item Tracker)
+1. [Item Tracker](#Item-Tracker)
 2. [Configurations](#configurations)
 3. [Map](#Map)
 4. [Pinned locations](#pinned-locations)

@@ -5,7 +5,7 @@
 1. [Trackers d'Items](#tracker-ditems)
 2. [Configurations](#configurations)
 3. [Carte](#Carte)
-4. [Lieux épinglés](#lieux-pingls)
+4. [Lieux épinglés](#lieux-épinglés)
 
 ![Organisation du Tracker sur Carte](https://uca74cc7c7ce301e623683d67375.previews.dropboxusercontent.com/p/thumb/AAcPJNa_8JDAq1eGIR-zvUzJ2AdZsIqwbiYMvNgAoFMxPqBSkh0Ek55DzAVTXlKvk99GNJxVJgrujglDNyZOeekdXrgLjz3uwwQvLAiCvfNJTburipDQtHAA81Cd1RNAQEQ8Wm6AyI6k8sjR1ftwym6pdxOSxZKp9S-kBubddahKsbzofOZtxEWTu3WNpLakxVBL-ZQYt8K-UrE2b8Jviy2QWP8NqaI3y4PH_NnFI8nt5UePAdNXFbpm6o_fyNRKL6R2GB2h8GD3BGuJu2BX0S3JeeDvAbA84gXosjSmWOuvXpvut35QgB5JHlEZYnj20Nvoqt6FQN0BGS1An-GPUhRIEuWpW_R6FnblZW1k7EG-J0KKEdAM9Df_nMy6y7rY_B0/p.png?size=2048x1536&size_mode=3)
 

@@ -3,8 +3,8 @@
 ## Organisation du Tracker
 
 1. [Objets](#les-objets)
-2. [Hieroglyphes](#les-hieroglyphes)
-3. [Compétences](#les-competences)
+2. [Hieroglyphes](#les-hiéroglyphes)
+3. [Compétences](#les-compétences)
 4. Consommables
 5. [Objectifs](#les-objectifs)
 
