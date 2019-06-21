@@ -10,7 +10,7 @@
 
 ## Item Tracker
 
-The Item Tracker doesn't change, you get more info about it in the [Item Tracker](Item%20Tracker.md) page.
+The Item Tracker doesn't change, you get more info about it in the [Item Tracker](Item%20Tracker) page.
 
 ## Configurations
 

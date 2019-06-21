@@ -11,7 +11,7 @@
 
 ## Tracker d'Items
 
-Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations nécessaires sur la page de [Tracker d'Items](Tracker-d'Items.md).
+Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations nécessaires sur la page de [Tracker d'Items](Tracker-d'Items).
 
 ## Configurations
 
