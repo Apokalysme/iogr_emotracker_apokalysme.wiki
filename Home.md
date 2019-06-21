@@ -15,7 +15,7 @@
 
 # Sommaire / Summary
 
-Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Installation)
+Tout d'abord / First of all : [Installation](Installation)
 
 ## French pages
 
@@ -24,5 +24,5 @@ Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_
 
 ## English pages
 
-* [Tracker d'Items](https://github.com/Ninban/iogr_emotracker_apokalysme/wiki/Item%20Tracker)
+* [Item Tracker](Item%20Tracker)
 * Map Tracker (upcoming)
