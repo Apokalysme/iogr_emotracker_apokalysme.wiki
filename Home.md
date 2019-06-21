@@ -24,5 +24,5 @@ Tout d'abord / First of all : [Installation](https://github.com/Apokalysme/iogr_
 
 ## English pages
 
-* Item Tracker (upcoming)
+* [Tracker d'Items](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Item%20Tracker)
 * Map Tracker (upcoming)
