@@ -20,7 +20,7 @@ Tout d'abord / First of all : [Installation](Installation)
 ## French pages
 
 * [Tracker d'Items](Tracker-d'Items)
-* Tracker sur Carte (à venir)
+* [Tracker sur Carte](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Tracker-sur-Carte)
 
 ## English pages
 
