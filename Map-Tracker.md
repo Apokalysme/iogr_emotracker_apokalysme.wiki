@@ -41,6 +41,11 @@ The Item Tracker doesn't change, you get more info about it in the [Item Tracker
 * Yellow: Some of the content is accessible in logic, but more is accessible by using a "sequence break" (glitch, for example)
 * Green: All the content is accessible
 
+<p> Squares use :
+
+* left-clic : displays details on item spots in this place, which permits you to click on cleared item spots individually
+* right-clic : marks the place as full cleared
+
 ## Pinned locations
 
 <p>By double clicking on a location sqaure or on the little pin icon in an item menu, you can pin the location at the bottom. That allows for remembering to revisit this location later. You can pin items or Dark Portals.
