@@ -94,7 +94,7 @@
 * Diamond Mine (Flayzer)
 * Angel Village (Ishtar)
 * Mountain Temple / Mount Kress (Fire Sprite)
-* Angkor Vat (Gorgon)
+* Angkor Wat (Gorgon)
 
 ![Kara's Locations](https://uc0b6c89d997a16ddb96a8ed491f.previews.dropboxusercontent.com/p/thumb/AAfqVXMNVy-alqV3ijglY5Bp1y5BtxntgPmFYGTQ4AeMK_FFgIeczQiWs3uzuYQsQQcnrZn-gq40khcHth0a5_ts9pXHHcCPaPQ7mpYpOPwduSqD6MKoAv5pWwhP5bN41X6Y3Zg08jHl3TKoFiC0kbeo7NWIOf2WHzbtjCjBv6S55hlGAbgeB6MDeHOaN9aKCrMrsnSEyXKAHr-2UYI-M_KXHr6JyA5Rk_xB4v19rzf4FBAKNf1PSUZyIBEr495vHVpL5PeYO3a4AFQS7dp0bg6-aHWZMZ5AFkzV5VPY4p7f_ocQ0eMepWfLGBfhXbi59ysNcHlpDOLF5Li3i9OZpxynQlB74Z4cNhX-lXPsCZnKeJXPzPZG-LqyoEAhaqQqbNY/p.png?fv_content=true&size_mode=5)
 
