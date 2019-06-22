@@ -43,6 +43,11 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 * jaune : une partie du contenu est accessible en logique, une autre l'est si vous utilisez un "sequence break" (glitch, par exemple)
 * vert : tous le contenu est accessible
 
+<p> Concernant les carrés :
+
+* clic gauche : fait apparaître le détail des objets du lieu, permettant de cliquer individuellement sur les spots que vous avez déjà fouillé
+* clic droit : marque l'endroit comme ayant été complètement fouillé
+
 ## Lieux épinglés
 
 <p>En double-cliquant sur un carré ou en cliquant sur la petite icone d'épingle dans le menu d'un lieu, vous pouvez marquer l'endroit pour, par exemple, penser à le revisiter plus tard. Vous pouvez aussi bien épingler le suivi des items que celui des Portails de Gaia.
