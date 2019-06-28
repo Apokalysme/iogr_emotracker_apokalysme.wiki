@@ -34,6 +34,7 @@
 * les Lunettes Noires / Black Glasses (Cristal brillant)
 * le Bégonia / Gorgon Flower (Jeune fille du Village des Natifs)
 * la Lettre de Lola / Lola's Letter (Eric / Erik)
+* le Journal du père / Father's Journal (Guide dans la salle des hiéroglyphes dans la Pyramide)
 
 ![Items utilisés ou donnés](https://uc5219fe72463108420790c2e27b.previews.dropboxusercontent.com/p/thumb/AAcq6-7a1dBhIfA5Pv8REtXKqAruLhkTt5fH3gsyEdH17nKh4CqN2N9JVcUZJjg9eMioBP9TRpxhIlFHUsT1ye5U59Dqhyc8E5WmcHheaSJqCo2lnL3Opmi4xzjccEj9aVz6MnmiJp0cbnr-qvyRZHC6xtjFBgRLmr65_vN4jKVnW3NAuq-YWE8UeFpcxoaeR2uvRu00HaR4enenXX2iO3mlIfI4ZkS_vq187yRvdh2YKMEo5-TkOEXWHsHIjP9PL9iAIynBvvSg5o8fr_TRNQKjor0FyghLiLGTPqkCBoCO1aTfUTKlyZwR3S8JhPiC1jNii5NoYZIdppb4890vVGt1FfhdF7YJ-weyzgqxRmUvXdVA2bMdm02uU8oKBFii1EI/p.png?fv_content=true&size_mode=5)
 
