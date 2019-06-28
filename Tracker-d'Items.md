@@ -8,7 +8,7 @@
 4. Consommables
 5. [Objectifs](#les-objectifs)
 
-![Organisation de l'Item Tracker](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?dl=1)
+![](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?dl=1)
 
 ## Les objets
 
