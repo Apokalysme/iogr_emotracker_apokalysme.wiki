@@ -1,4 +1,4 @@
-# Astuces d'utilisations du Tracker sur Carte
+# Astuces d'utilisations du Tracker sur Carte du Monde
 
 ## Organisation du Tracker
 
@@ -11,7 +11,9 @@
 
 ## Tracker d'Items
 
-Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations nécessaires sur la page de [Tracker d'Items](Tracker-d'Items).
+<p>La partie des items du Tracker sur Carte comporte une différence par rapport au Tracker d'Item simple : il y a 2 icones pour Flora / Kara. Cette spécificité sera expliquée plus bas dans cette page.
+
+<p>Pour le reste du fonctionnement du Tracker d'Items, vous pouvez donc voir toutes les informations nécessaires sur la page de [Tracker d'Items](Tracker-d'Items).
 
 ## Configurations
 
@@ -27,6 +29,15 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 
 ![Configurations des portails - All](https://www.dropbox.com/s/ic0iiq4w07fpze7/MapTracker_DarkSpacesAll.png?raw=1)
 
+<p>Il est possible d'indiquer quel est le mode que vous avez choisi pour votre seed. Actuellement, la seule différence notable, est qu'en Chaos, l'accès à l'un des Portails de Gaia change dans la Grande Muraille. Mais d'autres différences pourront être trouvées ou apparaître.
+
+![Completable]()
+![Beatable]()
+![Chaos]()
+
+Voici la différence notée en mode Chaos, qui fait que sans la Glissage / Psycho Slider ou la Toupie / Spin Dash, l'accès au premier Portail peut être impossible :
+![Différence en Chaos]()
+
 ## Carte
 
 <p>La carte est celle du monde entier de Illusion of Gaia. Un carré vert/jaune/orange apparaîtra pour chaque lieu à visiter : ville (endroit sans combat) ou donjon (avec des créatures). Par exemple, le Chateau Edmond (Edward's Castle) et la Prison sont deux lieux différents.
@@ -36,6 +47,10 @@ Le Tracker d'Items ne change pas, vous pouvez donc voir toutes les informations 
 <p>Lorsque les Portails de Gaia sont affichés, un carré supplémentaire apparaît pour les lieux où ces portails se trouvent. Comme ici, pour la Prison du chateau (le chateau lui-même n'ayant pas de portail).
 
 ![Affichage des portails](https://www.dropbox.com/s/drx6trzr641tpeo/MapTracker_DarkSpacesDisplay.png?raw=1)
+
+<p>Concernant Flora, la deuxième icone sert à marquer si Flora a été sauvée ou non (clic-gauche pour marquer ou retirer la marque). La première icone sert à indiquer où se trouve le tableau de Flora (ce que l'on peut savoir grâce à la lettre de Luc / Lance's Letter ou en trouvant le tableau directement sur place). Il suffit d'effectuer un clic-gauche pour faire défiler les différents lieux possibles. Les icones qui défileront sont les mêmes que pour l'icone du Tracker d'Item simple. La principale utilité de cette icone est qu'avec tous les items nécessaires pour accéder au tableau (dont, notamment, la poudre magique) et sa localisation indiquée, un carré supplementaire apparaitra sur la carte (ci-dessous, un exemple pour la Prison du Chateau).
+
+![Peinture dans la Prison du Chateau]()
 
 <p> La couleur des carrés indiquent l'accessibilité de ce qu'il y a dans les différents endroits :
 

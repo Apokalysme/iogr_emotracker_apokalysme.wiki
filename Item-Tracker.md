@@ -34,6 +34,7 @@
 * Black Glasses (Shining crystal)
 * Gorgon Flower (Young girl in Natives' Village)
 * Lola's Letter (Eric / Erik)
+* Father's Journal (Guide in Hieroglyphs' room in Pyramid)
 
 ![Used of given items](https://www.dropbox.com/s/2nou11ixy070oxh/ItemTracker_ItemsUsed.png?raw=1)
 

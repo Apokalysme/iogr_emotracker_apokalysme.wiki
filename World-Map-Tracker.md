@@ -1,4 +1,4 @@
-# Tips and tricks for the Map Tracker
+# Tips and tricks for the World Map Tracker
 
 ## Tracker organization
 
@@ -11,7 +11,9 @@
 
 ## Item Tracker
 
-The Item Tracker doesn't change, you get more info about it in the [Item Tracker](Item%20Tracker) page.
+<p>Item part on World Map Tracker get one difference compared to simple Item Tracker : there is 2 icons for Kara. This will be explained lower in this page.
+
+<p>You get more info about Item Tracker in the [Item Tracker](Item-Tracker) page.
 
 ## Configurations
 
@@ -27,6 +29,15 @@ The Item Tracker doesn't change, you get more info about it in the [Item Tracker
 
 ![Configurations des portails - All](https://www.dropbox.com/s/ic0iiq4w07fpze7/MapTracker_DarkSpacesAll.png?raw=1)
 
+<p>You can specify which mode you have chosen for your seed. For now, the only difference is that first Dark Space from Great Wall isn't necessary accessible. Others could be found or appear in the future.
+
+![Completable]()
+![Beatable]()
+![Chaos]()
+
+In Chaos, without Psycho Slider or Spin Dash, in Great Wall, first Dark Space can be inaccessible :
+![Chaos difference]()
+
 ## Map
 
 <p>This is the whole Illusion of Gaia map. A green/yellow/orange square appears for each available location: town (location without combat) or dungeon (with monsters). For example, Edward's Castle and the Prison are two different locations
@@ -36,6 +47,10 @@ The Item Tracker doesn't change, you get more info about it in the [Item Tracker
 <p>When the Dark Portals are shown on the map, an additional square will show for the locations where the Portals can appear. For example, here is for the Castle Prison (the Castle itself doesn't have a portal).
 
 ![Portals](https://www.dropbox.com/s/drx6trzr641tpeo/MapTracker_DarkSpacesDisplay.png?raw=1)
+
+<p>About Kara, second icon is used to mark if Kara is saved or not (left-click to mark/unmark). First icon is used to mark where is Kara's Paint (that you can know with Lance's Letter or by going through minor dungeons). You can left-click to scroll through all possible locations. These are same icons as those in simple Item Tracker. This location icon is used to display Kara's Paint location on the map, provided that you have all necessary items to access it (including magic dust).
+
+![Kara's Paint in Castle's Prison]()
 
 <p> The square colours are classified by the availability rules of each location:
 
