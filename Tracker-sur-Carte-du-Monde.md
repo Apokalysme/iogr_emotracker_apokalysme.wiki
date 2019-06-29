@@ -51,7 +51,7 @@ Voici la différence notée en mode Chaos, qui fait que sans la Glissage / Psych
 
 <p>Concernant Flora, la deuxième icone sert à marquer si Flora a été sauvée ou non (clic-gauche pour marquer ou retirer la marque). La première icone sert à indiquer où se trouve le tableau de Flora (ce que l'on peut savoir grâce à la lettre de Luc / Lance's Letter ou en trouvant le tableau directement sur place). Il suffit d'effectuer un clic-gauche pour faire défiler les différents lieux possibles. Les icones qui défileront sont les mêmes que pour l'icone du Tracker d'Item simple. La principale utilité de cette icone est qu'avec tous les items nécessaires pour accéder au tableau (dont, notamment, la poudre magique) et sa localisation indiquée, un carré supplementaire apparaitra sur la carte (ci-dessous, un exemple pour la Prison du Chateau).
 
-![Peinture dans la Prison du Chateau]()
+![Peinture dans la Prison du Chateau](https://www.dropbox.com/s/00pydgkteyw4d1w/MapTracker_KaraLocation.png?raw=1)
 
 <p> La couleur des carrés indiquent l'accessibilité de ce qu'il y a dans les différents endroits :
 
