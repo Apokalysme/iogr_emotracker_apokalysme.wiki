@@ -13,7 +13,7 @@
 
 <p>Item part on World Map Tracker get one difference compared to simple Item Tracker : there is 2 icons for Kara. This will be explained lower in this page.
 
-For more info about Item Tracker : [Item Tracker](https://github.com/Apokalysme/iogr_emotracker_apokalysme/wiki/Item-Tracker)
+You get more info about Item Tracker in the [Item Tracker](Item-Tracker) page.
 
 ## Configurations
 
