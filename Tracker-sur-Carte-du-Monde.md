@@ -31,12 +31,13 @@
 
 <p>Il est possible d'indiquer quel est le mode que vous avez choisi pour votre seed. Actuellement, la seule différence notable, est qu'en Chaos, l'accès à l'un des Portails de Gaia change dans la Grande Muraille. Mais d'autres différences pourront être trouvées ou apparaître.
 
-![Completable]()
-![Beatable]()
-![Chaos]()
+![Completable](https://www.dropbox.com/s/ak4qcu7of7rfebh/MapTracker_CompletableSetting.png?raw=1)
+![Beatable](https://www.dropbox.com/s/033hed9negcoscq/MapTracker_BeatableSetting.png?raw=1)
+![Chaos](https://www.dropbox.com/s/canwxviri5ogwnx/MapTracker_ChaosSetting.png?raw=1)
 
 Voici la différence notée en mode Chaos, qui fait que sans la Glissage / Psycho Slider ou la Toupie / Spin Dash, l'accès au premier Portail peut être impossible :
-![Différence en Chaos]()
+
+![Différence en Chaos](https://www.dropbox.com/s/a10tf2hbsmd7sy1/MapTracker_ChaosMode.png?raw=1)
 
 ## Carte
 
