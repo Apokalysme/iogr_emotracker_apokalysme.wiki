@@ -31,12 +31,13 @@
 
 <p>You can specify which mode you have chosen for your seed. For now, the only difference is that first Dark Space from Great Wall isn't necessary accessible. Others could be found or appear in the future.
 
-![Completable]()
-![Beatable]()
-![Chaos]()
+![Completable](https://www.dropbox.com/s/ak4qcu7of7rfebh/MapTracker_CompletableSetting.png?raw=1)
+![Beatable](https://www.dropbox.com/s/033hed9negcoscq/MapTracker_BeatableSetting.png?raw=1)
+![Chaos](https://www.dropbox.com/s/canwxviri5ogwnx/MapTracker_ChaosSetting.png?raw=1)
 
 In Chaos, without Psycho Slider or Spin Dash, in Great Wall, first Dark Space can be inaccessible :
-![Chaos difference]()
+
+![Chaos difference](https://www.dropbox.com/s/a10tf2hbsmd7sy1/MapTracker_ChaosMode.png?raw=1)
 
 ## Map
 
@@ -50,7 +51,7 @@ In Chaos, without Psycho Slider or Spin Dash, in Great Wall, first Dark Space ca
 
 <p>About Kara, second icon is used to mark if Kara is saved or not (left-click to mark/unmark). First icon is used to mark where is Kara's Paint (that you can know with Lance's Letter or by going through minor dungeons). You can left-click to scroll through all possible locations. These are same icons as those in simple Item Tracker. This location icon is used to display Kara's Paint location on the map, provided that you have all necessary items to access it (including magic dust).
 
-![Kara's Paint in Castle's Prison]()
+![Kara's Paint in Castle's Prison](https://www.dropbox.com/s/00pydgkteyw4d1w/MapTracker_KaraLocation.png?raw=1)
 
 <p> The square colours are classified by the availability rules of each location:
 
