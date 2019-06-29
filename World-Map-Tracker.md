@@ -13,7 +13,7 @@
 
 <p>Item part on World Map Tracker get one difference compared to simple Item Tracker : there is 2 icons for Kara. This will be explained lower in this page.
 
-<p>You get more info about Item Tracker in the [Item Tracker](Item Tracker) page.
+<p>You get more info about Item Tracker in the [Item Tracker](Item-Tracker) page.
 
 ## Configurations
 
