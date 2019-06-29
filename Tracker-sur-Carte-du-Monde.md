@@ -13,7 +13,7 @@
 
 <p>La partie des items du Tracker sur Carte comporte une différence par rapport au Tracker d'Item simple : il y a 2 icones pour Flora / Kara. Cette spécificité sera expliquée plus bas dans cette page.
 
-<p>Pour le reste du fonctionnement du Tracker d'Items, vous pouvez donc voir toutes les informations nécessaires sur la page de ![Tracker d'Items](Tracker-d'Items).
+<p>Pour le reste du fonctionnement du Tracker d'Items, vous pouvez donc voir toutes les informations nécessaires sur la page de [Tracker d'Items](Tracker-d'Items).
 
 ## Configurations
 
