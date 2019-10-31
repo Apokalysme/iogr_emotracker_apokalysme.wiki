@@ -42,12 +42,13 @@
 
 <ol>
 <li>Launch EmoTracker on Item Tracker mode</li>
-<li>Enable and Start LUA in EmoTracker by right-clicking on robot icon</li>
-<img src=></img>
+<li>Enable and Start LUA in EmoTracker by right-clicking on robot icon (icon will become yellow)</li>
+<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
 <li>Launch Snes9x-rr start your seed</li>
-<li>Start LUA script to connect emulator and EmoTracker</li>
-<img src=></img>
-<img src=></img>
+<li>Start LUA script to connect emulator and EmoTracker (EmoTracker robot icon will become blue)</li>
+<img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_Snes9x-rr_Lua1.png?raw=1></img>
+<img src=https://www.dropbox.com/s/d15o1z2vlsspcxm/ItemsAutotracker_Snes9x-rr_Lua2.png?raw=1></img>
+<li>Items Autotracker is ready</li>
 </ol>
 
 ## BizHawk
