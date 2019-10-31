@@ -53,17 +53,18 @@
 
 ## BizHawk
 
-<p>
+<p>Vous pouvez trouver BizHawk ...
 
-![]()
-
-<p>
-
-![]()
-
-<p>
-
-![]()
+<ol>
+<li>Démarrer EmoTracker sur le Tracker d'Items</li>
+<li>Activer le LUA dans EmoTracker en faisant un clic-droit sur l'icone de robot (l'icone deviendra jaune)</li>
+<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
+<li>Démarrer l'émulateur BizHawk, configurer le Core BSNES, puis démarrer la seed</li>
+<img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_BizHawk_Lua1.png?raw=1></img>
+<li>Démarrer le script LUA pour la connexion avec EmoTracker (l'icone de robot d'EmoTracker passera au bleu)</li>
+<img src=https://www.dropbox.com/s/d15o1z2vlsspcxm/ItemsAutotracker_BizHawk_Lua2.png?raw=1></img>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
 
 ## SD2SNES
 
