@@ -2,7 +2,7 @@
 
 ## Summary
 
-0. [Introduction to Items Autotracker](#introduction-to-autotracker)
+0. [Introduction to Items Autotracker](#introduction-to-items-autotracker)
 1. [Snes9x-rr](#snes9x-rr)
 2. [BizHa-wk](#bizhawk)
 3. [SD2SNES](#sd2snes)
