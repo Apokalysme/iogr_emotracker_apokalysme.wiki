@@ -4,7 +4,7 @@
 
 0. [Présentation du Tracker Automatique d'Items](#presentation-du-tracker-automatique-d-items)
 1. [Snes9x-rr](#snes9x-rr)
-2. [BizHa-wk](#bizhawk)
+2. [BizHawk](#bizhawk)
 3. [SD2SNES](#sd2snes)
 4. [SNES Mini](#snes-mini)
 
