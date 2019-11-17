@@ -69,7 +69,9 @@
 ## SD2SNES
 
 <p>Vous pouvez télécharger SD2SNes sur le site du projet : ![Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
+
 <p>Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : ![Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
+
 <p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : ![Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
 <p>Sur votre carte SD, suivez les étapes suivantes :
