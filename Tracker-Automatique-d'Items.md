@@ -68,11 +68,11 @@
 
 ## SD2SNES
 
-<p>Vous pouvez télécharger SD2SNes sur le site du projet : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
+Vous pouvez télécharger SD2SNes sur le site du projet : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
 
-<p>Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
+Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
 
-<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
 <p>Sur votre carte SD, suivez les étapes suivantes :
 <ol>
@@ -91,13 +91,15 @@
 
 ## SNES Mini
 
-<p>
+Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES - https://github.com/Skarsnik/QUsb2snes
-> Téléchargez la dernière version de Hakchi2 CE - https://github.com/TeamShinkansen/hakchi2/releases
-> Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE
-> Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.
-> Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"
+Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
+
+<li>Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES</li>
+<li>Téléchargez la dernière version de Hakchi2 CE</li>
+<li>Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE</li>
+<li>Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.</li>
+<li>Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"</li>
 <li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
