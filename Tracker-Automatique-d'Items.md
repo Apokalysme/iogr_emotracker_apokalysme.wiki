@@ -68,23 +68,37 @@
 
 ## SD2SNES
 
-<p>
+<p>Vous pouvez télécharger SD2SNes sur le site du projet : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
+<p>Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-![]()
-
-<p>
-
-![]()
+<p>Sur votre carte SD, suivez les étapes suivantes :
+<ol>
+<li>Sauvegardez vos jeux (dossier "saves") quelque part, puis, supprimez le dossier SD2SNES</li>
+<li>Téléchargez et décompressez le programme SD2SNES sur votre carte SD</li>
+<li>Remettez votre dossier saves à sa place</li>
+<li>Connectez votre SD2SNES via un câble micro-USB et lancez SD2SNes</li>
+<li>Téléchargez et décompressez usb2snes ou QUsb2Snes</li>
+<li>Lancez le programme "usb2snes.exe" ou "QUsb2Snes" (selon ce que vous avez choisi d'utiliser) : une icone devrait apparaitre à droite de la barre des tâches</li>
+<img src=></img>
+<img src=></img>
+<li>Lancez EmoTracker</li>
+<li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol> 
 
 ## SNES Mini
 
 <p>
 
-![]()
-
-<p>
-
-![]()
+Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES - https://github.com/Skarsnik/QUsb2snes
+> Téléchargez la dernière version de Hakchi2 CE - https://github.com/TeamShinkansen/hakchi2/releases
+> Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE
+> Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.
+> Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"
+<li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
 
 # Testez
 
