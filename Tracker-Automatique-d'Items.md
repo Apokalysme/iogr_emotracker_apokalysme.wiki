@@ -91,7 +91,7 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 <img src=https://www.dropbox.com/s/w99mvj3bvucxb82/ItemsAutotracker_SD2SNES_icone.png?raw=1></img>
 <li>Lancez EmoTracker</li>
 <li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
-<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
@@ -108,7 +108,7 @@ Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Rele
 <li>Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.</li>
 <li>Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"</li>
 <li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
-<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
