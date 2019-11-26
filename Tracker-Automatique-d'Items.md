@@ -60,9 +60,12 @@
 <li>Activer le LUA dans EmoTracker en faisant un clic-droit sur l'icone de robot (l'icone deviendra jaune)</li>
 <img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
 <li>Démarrer l'émulateur BizHawk, configurer le Core BSNES, puis démarrer la seed</li>
-<img src=?raw=1></img>
+<img src=https://www.dropbox.com/s/x0lzilhpcfijbs1/ItemsAutotracker_BizHawk_Lua1.png?raw=1></img>
 <li>Démarrer le script LUA pour la connexion avec EmoTracker (l'icone de robot d'EmoTracker passera au bleu)</li>
-<img src=?raw=1></img>
+<img src=https://www.dropbox.com/s/as0g9ng6fr6f41e/ItemsAutotracker_BizHawk_Lua2.png?raw=1></img>
+<img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
+<img src=https://www.dropbox.com/s/j59wfwmhlfqbfaw/ItemsAutotracker_BizHawk_Lua4.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ssfn2z6g9chlcw4/ItemsAutotracker_BizHawk_Lua5.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
