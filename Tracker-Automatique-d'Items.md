@@ -84,13 +84,16 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 <li>Remettez votre dossier saves à sa place</li>
 <li>Connectez votre SD2SNES via un câble micro-USB et lancez SD2SNes</li>
 <li>Téléchargez et décompressez usb2snes ou QUsb2Snes</li>
-<li>Lancez le programme "usb2snes.exe" ou "QUsb2Snes" (selon ce que vous avez choisi d'utiliser) : une icone devrait apparaitre à droite de la barre des tâches</li>
-<img src=></img>
-<img src=></img>
+<li>Lancez le programme "usb2snes.exe" ou "QUsb2Snes" (selon ce que vous avez choisi d'utiliser)</li>
+<img src=https://www.dropbox.com/s/mrr740aotdg8ewn/ItemsAutotracker_SD2SNES_usb2snes.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ck5f1mwm7tr053o/ItemsAutotracker_SD2SNES_qusb2snes.png?raw=1></img>
+<li>Une icone devrait apparaitre à droite de la barre des tâches</li>
+<img src=https://www.dropbox.com/s/w99mvj3bvucxb82/ItemsAutotracker_SD2SNES_icone.png?raw=1></img>
 <li>Lancez EmoTracker</li>
 <li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
-</ol> 
+</ol>
 
 ## SNES Mini
 
@@ -98,12 +101,14 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 
 Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
+<ol>
 <li>Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES</li>
 <li>Téléchargez la dernière version de Hakchi2 CE</li>
 <li>Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE</li>
 <li>Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.</li>
 <li>Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"</li>
 <li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
