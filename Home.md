@@ -20,9 +20,11 @@ Tout d'abord / First of all : [Installation](Installation)
 ## French pages
 
 * [Tracker d'Items](Tracker-d'Items)
+* [Tracker Automatique d'Items](Tracker-Automatique-d'Items)
 * [Tracker sur Carte du Monde](Tracker-sur-Carte-du-Monde)
 
 ## English pages
 
 * [Item Tracker](Item-Tracker)
+* [Items Autotracker](Items-Autotracker)
 * [World Map Tracker](World-Map-Tracker)
