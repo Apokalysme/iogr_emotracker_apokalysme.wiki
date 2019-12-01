@@ -53,7 +53,7 @@
 
 ## BizHawk
 
-<p>Vous pouvez trouver BizHawk ...
+Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
 
 <ol>
 <li>Démarrer EmoTracker sur le Tracker d'Items</li>

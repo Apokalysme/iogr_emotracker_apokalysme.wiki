@@ -45,7 +45,7 @@
 <li>Enable and Start LUA in EmoTracker by right-clicking on robot icon (icon will become yellow)</li>
 <img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
 <li>Launch Snes9x-rr start your seed</li>
-<li>Start LUA script to connect emulator and EmoTracker (EmoTracker robot icon will become blue)</li>
+<li>Start LUA script to connect emulator and EmoTracker (EmoTracker robot icon should become blue)</li>
 <img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_Snes9x-rr_Lua1.png?raw=1></img>
 <img src=https://www.dropbox.com/s/d15o1z2vlsspcxm/ItemsAutotracker_Snes9x-rr_Lua2.png?raw=1></img>
 <li>Items Autotracker is ready</li>
@@ -53,37 +53,64 @@
 
 ## BizHawk
 
-<p>
+You can find BizHawk on BizHawk's GitHub project page : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
 
-![]()
-
-<p>
-
-![]()
-
-<p>
-
-![]()
+<ol>
+<li>Launch EmoTracker on Item Tracker mode</li>
+<li>Enable and start LUA in EmoTracker by right-clicking on robot icon (icon will become yellow)</li>
+<img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
+<li>Launch BizHawk emulator, setup BSNES core, and run your seeded ROM</li>
+<img src=https://www.dropbox.com/s/x0lzilhpcfijbs1/ItemsAutotracker_BizHawk_Lua1.png?raw=1></img>
+<li>Start LUA script to connect BizHawk with EmoTracker (EmoTracker robot icon should become blue)</li>
+<img src=https://www.dropbox.com/s/as0g9ng6fr6f41e/ItemsAutotracker_BizHawk_Lua2.png?raw=1></img>
+<img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
+<img src=https://www.dropbox.com/s/j59wfwmhlfqbfaw/ItemsAutotracker_BizHawk_Lua4.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ssfn2z6g9chlcw4/ItemsAutotracker_BizHawk_Lua5.png?raw=1></img>
+<li>Items Autotracker is ready</li>
+</ol>
 
 ## SD2SNES
 
-<p>
+You can download SD2SNes on official website : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
 
-![]()
+You can download USB2SNes on RedGuyyyy's GitHub page : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
 
-<p>
+You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-![]()
+<p>On your SD card, follow these steps <b>(2 firsts steps are only needed if you need to update to new SD2SNES version)</b> :
+<ol>
+<li>Backup your games ("saves" folder) on your computer, and then, delete SD2SNES folder</li>
+<li>Download and unzip SD2SNES on you card</li>
+<li>Remettez votre dossier saves à sa place</li>
+<li>Connect your SD2SNES with micro-USB connector and launch SD2SNES</li>
+<li>Download and unzip usb2snes or QUsb2Snes</li>
+<li>Launch "usb2snes.exe" or "QUsb2Snes" (depending on what you've chosen to use)</li>
+<img src=https://www.dropbox.com/s/mrr740aotdg8ewn/ItemsAutotracker_SD2SNES_usb2snes.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ck5f1mwm7tr053o/ItemsAutotracker_SD2SNES_qusb2snes.png?raw=1></img>
+<li>An icon should appear on your taskbar, to the right</li>
+<img src=https://www.dropbox.com/s/w99mvj3bvucxb82/ItemsAutotracker_SD2SNES_icone.png?raw=1></img>
+<li>Launch EmoTracker</li>
+<li>Click on robot head on the bottom right, and choose SD2SNES : robot icon should become blue</li>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
+<li>Items Autotracker is ready</li>
+</ol>
 
 ## SNES Mini
 
-<p>
+You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-![]()
+You can download Hakchi2 CE on Team Shinkansen GitHub page : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
-<p>
-
-![]()
+<ol>
+<li>Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES</li>
+<li>Téléchargez la dernière version de Hakchi2 CE</li>
+<li>Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE</li>
+<li>Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.</li>
+<li>Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"</li>
+<li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
 
 # Test and Feedback
 
