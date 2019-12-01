@@ -79,9 +79,9 @@ You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb
 
 <p>On your SD card, follow these steps <b>(2 firsts steps are only needed if you need to update to new SD2SNES version)</b> :
 <ol>
-<li>Backup your games ("saves" folder) on your computer, and then, delete SD2SNES folder</li>
+<li>Backup your games ("saves" folder) and your entire SD2SNES folder on your computer, and then, delete SD2SNES folder on your card</li>
 <li>Download and unzip SD2SNES on you card</li>
-<li>Remettez votre dossier saves à sa place</li>
+<li>Put back your "saves" folder in place</li>
 <li>Connect your SD2SNES with micro-USB connector and launch SD2SNES</li>
 <li>Download and unzip usb2snes or QUsb2Snes</li>
 <li>Launch "usb2snes.exe" or "QUsb2Snes" (depending on what you've chosen to use)</li>
@@ -102,14 +102,14 @@ You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb
 You can download Hakchi2 CE on Team Shinkansen GitHub page : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
 <ol>
-<li>Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES</li>
-<li>Téléchargez la dernière version de Hakchi2 CE</li>
-<li>Dans le dossier qUSB2SNES, prenez le fichier serverstuff.hmod et déposez le dans Hakchi2 CE</li>
-<li>Ouvrez qSD2SNES. L'application sera réduite dans la barre des tâches.</li>
-<li>Faites un clic droit sur l'application, allez dans Appareils et sélectionnez "enable SNES Classic support (experimental)"</li>
-<li>Cliquez le robot en bas à droite dans votre fenêtre EmoTracker, et sélectionnez SD2SNES : le robot devrait passer au bleu</li>
+<li>Download qSD2SNES, that emulate your SNES mini like SD2SNES</li>
+<li>Download latest Hakchi2 CE version</li>
+<li>In qUSB2SNES folder, take serverstuff.hmod file and put it in Hakchi2 CE</li>
+<li>Launch qSD2SNES. Application will be reduced in taskbar.</li>
+<li>Right-clic on qSD2SNES icon in taskbar, go to "Apparels" and select "enable SNES Classic support (experimental)"</li>
+<li>Launch EmoTracker, right-clic on robot icon, and select SD2SNES : icon should become blue</li>
 <img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
-<li>Le Tracker Automatique d'Items est prêt</li>
+<li>Items autotracker is ready</li>
 </ol>
 
 # Test and Feedback
