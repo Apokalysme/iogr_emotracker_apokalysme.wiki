@@ -79,9 +79,9 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 
 <p>Sur votre carte SD, suivez les étapes suivantes :
 <ol>
-<li>Sauvegardez vos jeux (dossier "saves") quelque part, puis, supprimez le dossier SD2SNES</li>
+<li>Sauvegardez vos jeux (dossier "saves") et le dossier SD2SNES entier quelque part sur votre PC, puis, supprimez le dossier SD2SNES de votre carte SD</li>
 <li>Téléchargez et décompressez le programme SD2SNES sur votre carte SD</li>
-<li>Remettez votre dossier saves à sa place</li>
+<li>Remettez votre sauvegarde du dossier "saves" sur la carte SD</li>
 <li>Connectez votre SD2SNES via un câble micro-USB et lancez SD2SNes</li>
 <li>Téléchargez et décompressez usb2snes ou QUsb2Snes</li>
 <li>Lancez le programme "usb2snes.exe" ou "QUsb2Snes" (selon ce que vous avez choisi d'utiliser)</li>
