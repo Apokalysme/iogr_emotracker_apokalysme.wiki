@@ -99,6 +99,8 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 
 Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
+Voici la version recommandée de QUsb2Snes à utiliser : [Release v0.7.8 . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases/tag/v0.7.8)
+
 Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
 <ol>
