@@ -15,7 +15,7 @@ Version number : "M.m.p.c"
  * <u>c :</u> minor corrections and fixes, which indicates minor fixes that don't have visible impact.
 
 Version types :
- * <u>Stable version, Release :</u> <b>"M.m.x.x" version, where "m" is between 0 and 6</b>. Il s'agit de la version stable disponible sur EmoTracker.
+ * <u>Stable version, Release :</u> <b>"M.m.x.x" version, where "m" is between 0 and 6</b>. This is the stable Release available directly in EmoTracker.
  * <u>Alpha version :</u> <b>"M.7.x.x" version</b> This is a first level test version, unstable and without functionning guarantees.
  * <u>Beta version :</u> <b>"M.8.x.x" version</b> This is a second level test version, still unstable, with global functionning guaranted but with potential bugs.
  * <u>Release Candidate, pre-Release M+1 :</u> <b>"M.9.x.x" version</b> This is a final test version, before stable release, potentially unstable and in the process of validation.
