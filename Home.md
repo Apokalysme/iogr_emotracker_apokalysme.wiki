@@ -16,6 +16,7 @@
 # Sommaire / Summary
 
 Tout d'abord / First of all : [Installation](Installation)
+
 Pour ceux qui veulent tester les versions en développement / For those who want to test in development versions : [InDevelopment](In Development)
 
 ## French pages
