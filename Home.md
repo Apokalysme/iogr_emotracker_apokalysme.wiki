@@ -17,7 +17,9 @@
 
 Tout d'abord / First of all : [Installation](Installation)
 
-Pour ceux qui veulent tester les versions en développement / For those who want to test in development versions : [En Développement / In Development](InDevelopment)
+Pour ceux qui veulent tester les versions en développement / For those who want to test in development versions :
+ * [En Développement (FR)](EnDeveloppement)
+ * [In Development (EN)](InDevelopment)
 
 ## French pages
 
