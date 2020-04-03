@@ -10,7 +10,7 @@ Illusion of Gaia : Randomizer tracker versions are organized as explained below.
 
 Version number : "M.m.p.c"
  * <u>M :</u> Major version, which indicates major features changes (addings, removings).
- * <u>m :</u> minor version, which indicates minor features changes (ajustments, temporary modifications, ...).
+ * <u>m :</u> minor version, which indicates minor features changes (adjustments, temporary modifications, ...).
  * <u>p :</u> patch, which indicates bug fixes applied.
  * <u>c :</u> minor corrections and fixes, which indicates minor fixes that don't have visible impact.
 
