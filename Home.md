@@ -18,8 +18,8 @@
 Tout d'abord / First of all : [Installation](Installation)
 
 Pour ceux qui veulent tester les versions en développement / For those who want to test in development versions :
- * [En Développement (FR)](EnDeveloppement)
- * [In Development (EN)](InDevelopment)
+ * [En Développement (FR)](En-Developpement)
+ * [In Development (EN)](In-Development)
 
 ## French pages
 
