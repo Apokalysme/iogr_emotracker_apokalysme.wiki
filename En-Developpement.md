@@ -8,17 +8,14 @@
 
 Les versions du tracker d'Illusion of Gaia : Randomizer sont organisées de la manière suivante.
 
-Numérotation des versions : "M.m.p.c"
+Numérotation des versions : "M.m.0.0"
  * <u>M :</u> version Majeure, qui indique un changement majeur des fonctionnalités (ajouts, suppressions).
  * <u>m :</u> version mineure, qui indique un changement mineur des fonctionnalités (ajustements, modifications temporaires, ...).
- * <u>p :</u> patch, qui indique des corrections de bugs.
- * <u>c :</u> corrections mineures, qui indique des corrections mineures, sans impact visible.
 
 Types de versions :
- * <u>Version Stable, Release :</u> <b>version "M.m.x.x", où "m" est entre 0 et 6</b>. Il s'agit de la version stable disponible directement sur EmoTracker.
- * <u>Version Alpha :</u> <b>version "M.7.x.x"</b> Il s'agit d'une version de test de premier niveau, instable et sans garantie de fonctionnement.
- * <u>Version Beta :</u> <b>version "M.8.x.x"</b> Il s'agit d'une version de test de deuxième niveau, encore instable, dont le fonctionnement global est garanti mais avec des bugs potentiels.
- * <u>Release Candidate, pré-Release M+1 :</u> <b>version "M.9.x.x"</b> Il s'agit d'une version de test finale, avant la version stable, potentiellement instable et en cours de validation.
+ * <u>Version Stable, Release :</u> <b>version "M.m.0.0", où "m" est entre 0 et 6</b>. Il s'agit de la version stable disponible directement sur EmoTracker.
+ * <u>Version Alpha :</u> <b>version "M.7.0.0"</b> Il s'agit d'une version de test de premier niveau, instable et sans garantie de fonctionnement.
+ * <u>Version Beta :</u> <b>version "M.8.0.0"</b> Il s'agit d'une version de test de deuxième niveau, encore instable, dont le fonctionnement global est garanti mais avec des bugs potentiels.
 
 [[retour en haut](#)]
 
@@ -37,8 +34,7 @@ Quand la version stable sort dans EmoTracker, elle devrait remplacer les version
 ## Packs
 
 Voici tous les packs de test disponibles :
- * Alpha : [Alpha_v3 - v2.7.0.1](https://www.dropbox.com/s/mx8xsuo6z2itiex/iogr_emotracker_apokalysme-alpha_v3-2.7.0.1.zip?dl=1) (dernière mise à jour 23/04/2020)
- * Beta : (coming soon)
- * Release Candidate : (coming soon)
+ * Alpha : [Alpha_v3 - v2.7](https://www.dropbox.com/s/mx8xsuo6z2itiex/iogr_emotracker_apokalysme-3-alpha.zip?dl=1) (dernière mise à jour : 23 Avril 2020)
+ * Beta : [Beta_v3 - v2.8](https://www.dropbox.com/s/thqcllnswvubi2t/iogr_emotracker_apokalysme-2-beta.zip?dl=1) (dernière mise à jour : 4 Mai 2020)
 
 [[retour en haut](#)]
