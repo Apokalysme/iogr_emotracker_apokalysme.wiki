@@ -35,6 +35,6 @@ When stable version is released in EmoTracker, it should replace test versions. 
 
 Here are all in development version available :
  * Alpha : [Alpha_v3 - v2.7](https://www.dropbox.com/s/mx8xsuo6z2itiex/iogr_emotracker_apokalysme-3-alpha.zip?dl=1) (last update : April 23th 2020)
- * Beta : [Beta_v3 - v2.8](https://www.dropbox.com/s/thqcllnswvubi2t/iogr_emotracker_apokalysme-2-beta.zip?dl=1) (last update : May 4th 2020)
+ * Beta : [Beta_v3 - v2.8](https://www.dropbox.com/s/thqcllnswvubi2t/iogr_emotracker_apokalysme-2-beta.zip?dl=1) (last update : May 7th 2020)
 
 [[back to top](#)]
