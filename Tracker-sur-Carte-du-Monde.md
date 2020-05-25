@@ -29,13 +29,26 @@ Pour le reste du fonctionnement du Tracker d'Items, vous pouvez donc voir toutes
 
 ![Configurations des portails - All](https://www.dropbox.com/s/ic0iiq4w07fpze7/MapTracker_DarkSpacesAll.png?raw=1)
 
+<p>Le tracker permet aussi de suivre l'emplacement des indices que vous aurez découvert. Vous pouvez donc cliquer sur le livre dans cette partie pour afficher ou non les indices sur la carte :
+
+* Livre grisé : aucun affichage des indices
+* Livre coloré : affichage des indices
+
+![Livre grisé](https://www.dropbox.com/s/07eurr5cv7i7ril/MapTracker_HintsOff.png?raw=1)
+![Livre coloré](https://www.dropbox.com/s/tvdsbdlwg9rkz87/MapTracker_HintsOn.png?raw=1)
+
+<p>Vous pouvez aussi indiquer si votre seed est en Open Mode ou non :
+
+![Open Mode OFF](https://www.dropbox.com/s/yv4k41l115jyjp4/MapTracker_OpenModeOff.png?raw=1)
+![Open Mode ON](https://www.dropbox.com/s/i6lx3yikivy2eun/MapTracker_OpenModeOn.png?raw=1)
+
 <p>Il est possible d'indiquer quel est le mode que vous avez choisi pour votre seed. Actuellement, la seule différence notable, est qu'en Chaos, l'accès à l'un des Portails de Gaia change dans la Grande Muraille. Mais d'autres différences pourront être trouvées ou apparaître.
 
 ![Completable](https://www.dropbox.com/s/ak4qcu7of7rfebh/MapTracker_CompletableSetting.png?raw=1)
 ![Beatable](https://www.dropbox.com/s/033hed9negcoscq/MapTracker_BeatableSetting.png?raw=1)
 ![Chaos](https://www.dropbox.com/s/canwxviri5ogwnx/MapTracker_ChaosSetting.png?raw=1)
 
-Voici la différence notée en mode Chaos, qui fait que sans la Glissage / Psycho Slider ou la Toupie / Spin Dash, l'accès au premier Portail peut être impossible :
+Voici la différence notée en mode Chaos, qui fait que sans la Glissade / Psycho Slider ou la Toupie / Spin Dash, l'accès au premier Portail peut être impossible :
 
 ![Différence en Chaos](https://www.dropbox.com/s/a10tf2hbsmd7sy1/MapTracker_ChaosMode.png?raw=1)
 
@@ -48,6 +61,10 @@ Voici la différence notée en mode Chaos, qui fait que sans la Glissage / Psych
 <p>Lorsque les Portails de Gaia sont affichés, un carré supplémentaire apparaît pour les lieux où ces portails se trouvent. Comme ici, pour la Prison du chateau (le chateau lui-même n'ayant pas de portail).
 
 ![Affichage des portails](https://www.dropbox.com/s/drx6trzr641tpeo/MapTracker_DarkSpacesDisplay.png?raw=1)
+
+<p>Lorsque les indices sont affichés, un carré supplémentaire apparaît pour les lieux où ces indices se trouvent :
+
+![Affichage des indices](https://www.dropbox.com/s/frjgsjz5g9vn6ub/MapTracker_HintsDisplay.png?raw=1)
 
 <p>Concernant Flora, la deuxième icone sert à marquer si Flora a été sauvée ou non (clic-gauche pour marquer ou retirer la marque). La première icone sert à indiquer où se trouve le tableau de Flora (ce que l'on peut savoir grâce à la lettre de Luc / Lance's Letter ou en trouvant le tableau directement sur place). Il suffit d'effectuer un clic-gauche pour faire défiler les différents lieux possibles. Les icones qui défileront sont les mêmes que pour l'icone du Tracker d'Item simple. La principale utilité de cette icone est qu'avec tous les items nécessaires pour accéder au tableau (dont, notamment, la poudre magique) et sa localisation indiquée, un carré supplementaire apparaitra sur la carte (ci-dessous, un exemple pour la Prison du Chateau).
 

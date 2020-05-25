@@ -29,6 +29,19 @@ You get more info about Item Tracker in the [Item Tracker](Item-Tracker) page.
 
 ![Configurations des portails - All](https://www.dropbox.com/s/ic0iiq4w07fpze7/MapTracker_DarkSpacesAll.png?raw=1)
 
+<p>Tracker allows you to follow hint locations. You can click on the book in this part to configure Hints visibility on the map.
+
+* Grey book : don't display hints
+* Colored book : display hints
+
+![Grey book](https://www.dropbox.com/s/07eurr5cv7i7ril/MapTracker_HintsOff.png?raw=1)
+![Colored book](https://www.dropbox.com/s/tvdsbdlwg9rkz87/MapTracker_HintsOn.png?raw=1)
+
+<p>You can indicate if your seed is in Open Mode :
+
+![Open Mode OFF](https://www.dropbox.com/s/yv4k41l115jyjp4/MapTracker_OpenModeOff.png?raw=1)
+![Open Mode ON](https://www.dropbox.com/s/i6lx3yikivy2eun/MapTracker_OpenModeOn.png?raw=1)
+
 <p>You can specify which mode you have chosen for your seed. For now, the only difference is that first Dark Space from Great Wall isn't necessary accessible. Others could be found or appear in the future.
 
 ![Completable](https://www.dropbox.com/s/ak4qcu7of7rfebh/MapTracker_CompletableSetting.png?raw=1)
@@ -41,13 +54,17 @@ In Chaos, without Psycho Slider or Spin Dash, in Great Wall, first Dark Space ca
 
 ## Map
 
-<p>This is the whole Illusion of Gaia map. A green/yellow/orange square appears for each available location: town (location without combat) or dungeon (with monsters). For example, Edward's Castle and the Prison are two different locations
+<p>This is the whole Illusion of Gaia map. A green/yellow/orange square appears for each available location : town (location without combat) or dungeon (with monsters). For example, Edward's Castle and the Prison are two different locations
 
 ![Items](https://www.dropbox.com/s/gbvim3wy9rafjs4/MapTracker_ItemsDisplay.png?raw=1)
 
 <p>When the Dark Portals are shown on the map, an additional square will show for the locations where the Portals can appear. For example, here is for the Castle Prison (the Castle itself doesn't have a portal).
 
 ![Portals](https://www.dropbox.com/s/drx6trzr641tpeo/MapTracker_DarkSpacesDisplay.png?raw=1)
+
+<p>When hints are displayed on the map, an additional square will show for the locations where the hints can appear :
+
+![Hints](https://www.dropbox.com/s/frjgsjz5g9vn6ub/MapTracker_HintsDisplay.png?raw=1)
 
 <p>About Kara, second icon is used to mark if Kara is saved or not (left-click to mark/unmark). First icon is used to mark where is Kara's Paint (that you can know with Lance's Letter or by going through minor dungeons). You can left-click to scroll through all possible locations. These are same icons as those in simple Item Tracker. This location icon is used to display Kara's Paint location on the map, provided that you have all necessary items to access it (including magic dust).
 

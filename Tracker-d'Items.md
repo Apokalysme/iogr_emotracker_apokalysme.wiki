@@ -1,14 +1,23 @@
 # Astuces d'utilisations du Tracker d'Items
 
+<p>Le Tracker d'Items existe maintenant sous plusieurs formes :
+
+* Tracker d'Items - Full : affichage organisé et plus lisible des différents objets du jeu, plus pratique pour les débutants
+* Tracker d'Items - Compact : affichage compact des items, mettant l'accent sur les informations les plus importantes
+* Tracker d'Items - Classic : affichage classique, gardé à des fins de compatibilité, et pour faciliter la transision vers les nouvelles variantes
+
 ## Organisation du Tracker
 
 1. [Objets](#les-objets)
 2. [Hieroglyphes](#les-hiéroglyphes)
 3. [Compétences](#les-compétences)
 4. Consommables
-5. [Objectifs](#les-objectifs)
+5. [Statistiques](#les-statistiques)
+6. [Objectifs](#les-objectifs)
 
-![Organisation de l'Item Tracker](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?raw=1)
+![Organisation de l'Item Tracker Complet](https://www.dropbox.com/s/48xchofmgvdw5f1/ItemTracker_Organisation-Full.png?raw=1)
+![Organisation de l'Item Tracker Compact](https://www.dropbox.com/s/dui2lnyjsr3kwcr/ItemTracker_Organisation-Compact.png?raw=1)
+![Organisation de l'Item Tracker Classique](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?raw=1)
 
 ## Les objets
 
@@ -52,7 +61,7 @@
 
 ## Les Hiéroglyphes
 
-<p>Vous avez la possibilité d'indiquer dans le tracker la combinaison de Hiéroglyphes nécessaires pour accéder au Boss de la Pyramide (combinaison obtenue dans le Journal). Pour cela, il vous suffit de cliquer droit sur chacun des 6 Hiéroglyphes pour effectuer une rotation des différents Hiéroglyphes.
+<p>Vous avez la possibilité d'indiquer dans le tracker la combinaison de Hiéroglyphes nécessaires pour accéder au Boss de la Pyramide (combinaison obtenue avec le Journal). Pour cela, il vous suffit de cliquer droit sur chacun des 6 Hiéroglyphes pour effectuer une rotation des différents Hiéroglyphes.
 
 ![Combinaison de Hiéroglyphes](https://www.dropbox.com/s/paq9dd26y5p9v6d/ItemTracker_HieroglyphOrder.png?raw=1)
 
@@ -81,6 +90,16 @@
 <p>La Charge de Paul et la Boule de Feu de Chrysaor peuvent être plus puissant en trouvant respectivement le Joyau de Lumière / Light Jewel et les deux Joyaux Noirs / Dark Jewels. En effectuant un second clic gauche sur les icones concernées, une étoile apparaitra, indiquant que le pouvoir amélioré a été obtenu. Un clic droit reviendra en arrière.
 
 ![Pouvoirs améliorés](https://www.dropbox.com/s/knotfotr8aj31d5/ItemTracker_ImprovedAbilities.png?raw=1)
+
+## Les statistiques
+
+<p>Dans les Trackers Full et Classiques, les statistiques du personnages sont marquables avec un clic gauche (augmente la statistique) ou un clic droit (réduit la statistique).
+
+* Les points de vie, maximum 40
+* L'attaque, maximum 10
+* La défense, maximum 10
+
+![Statistiques](https://www.dropbox.com/s/nqksm2ak4o5ctwe/ItemTracker_Statistics.png?raw=1))
 
 ## Les objectifs
 

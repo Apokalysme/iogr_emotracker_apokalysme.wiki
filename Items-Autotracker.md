@@ -5,8 +5,9 @@
 0. [Introduction to Items Autotracker](#introduction-to-items-autotracker)
 1. [Snes9x-rr](#snes9x-rr)
 2. [BizHawk](#bizhawk)
-3. [SD2SNES](#sd2snes)
-4. [SNES Mini](#snes-mini)
+3. [RetroArch](#retroarch)
+4. [SD2SNES](#sd2snes)
+5. [SNES Mini](#snes-mini)
 
 ## Introduction to Items Autotracker
 
@@ -14,7 +15,7 @@
 
 <p>Here is all features currently supported by Items Autotracker :
 
-* <u>Items acquisition :</u> each time you get an item
+* <u>Items acquisition and use :</u> each time you get and use an item (except for herbs)
 * <u>Red Jewels given to Jeweler :</u> each time you use a Red Jewel or talk to Jeweler and choosing to give Red Jewels in your inventory
 * <u>Needed Mystic Statues to finish seed :</u> when you talk to South Cape teacher
 * <u>Mystic Statues acquisition :</u> each time you get a Mystic Statue
@@ -22,10 +23,7 @@
 * <u>Kara's paint location :</u> if you read Lance's Letter or you enter in the room where Kara's paint is located
 * <u>Kara's rescue :</u> when you use Magic Dust on Kara's paint
 * <u>Will and Freedan abilities :</u> each time you get an ability in Dark Space, and when you use the Light Jewel and the two Dark Jewels
-
-<p>Features unsupported by Items Autotracker :
-
-* Items use
+* <u>Will's statistics :</u> each time you clean a room to get a stat orb or each time you use items that improve your statistics
 
 <p> In following sections, you'll find all informations about how to setup Items Autotracker in most of cases.
 
@@ -66,6 +64,26 @@ You can find BizHawk on BizHawk's GitHub project page : [Releases . TASVideos/Bi
 <img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
 <img src=https://www.dropbox.com/s/j59wfwmhlfqbfaw/ItemsAutotracker_BizHawk_Lua4.png?raw=1></img>
 <img src=https://www.dropbox.com/s/ssfn2z6g9chlcw4/ItemsAutotracker_BizHawk_Lua5.png?raw=1></img>
+<li>Items Autotracker is ready</li>
+</ol>
+
+## RetroArch
+
+You can download RetroArch on RetroArch official website : [RetroArch - Downloads](https://www.retroarch.com/?page=platforms)
+
+You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+
+First of all, you can only use autotracker with snes9x and bsnes cores. <b>bsnes core is strongly recommanded !</b>
+
+<ol>
+<li>Edit "retroarch.cfg" file and set <code>network_cmd_enable = "true"</code></li>
+<img src=?raw=1></img>
+<li>Start QUsb2Snes, right-clic tray icon and "Devices > Enable RetroArch virtual device"</li>
+<img src=?raw=1></img>
+<li>Launch RetroArch, setup Snes9x or BSNES core, and run your seeded ROM</li>
+<img src=?raw=1></img>
+<li>Start EmoTracker and right-clic autotracker and choose "SNES > SD2SNES" (EmoTracker robot icon should become blue)</li>
+<img src=?raw=1></img>
 <li>Items Autotracker is ready</li>
 </ol>
 

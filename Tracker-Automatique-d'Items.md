@@ -5,6 +5,7 @@
 0. [Présentation du Tracker Automatique d'Items](#presentation-du-tracker-automatique-d-items)
 1. [Snes9x-rr](#snes9x-rr)
 2. [BizHawk](#bizhawk)
+3. [RetroArch](#retroarch)
 3. [SD2SNES](#sd2snes)
 4. [SNES Mini](#snes-mini)
 
@@ -15,6 +16,7 @@
 <p>Voici ce que le Tracker Automatique d'Items est capable de tracker :
 
 * <u>Obtention des objets :</u> à chaque fois que vous obtenez un objet
+* <u>L'utilisation des items:</u> à chaque fois que vous utilisez un objet dont l'utilisation peut être marquée
 * <u>Joyaux de feu (Red Jewels) donnés au Joallier :</u> à chaque fois que vous utilisez un Rubis de feu ou que vous parlez au Joallier et choisissez de lui donner les Rubis de votre inventaire
 * <u>Les Statues Hexades (Mystic Statues) nécessaires pour terminer la seed :</u> Lorsque vous parlez à l'instituteur à Cap Sud (South Cape)
 * <u>L'obtention des Statues Hexades :</u> à chaque fois que vous obtenez une statue
@@ -22,10 +24,7 @@
 * <u>L'emplacement de Kara :</u> Si vous lisez la lettre de Luc ou que vous vous rendez dans la salle où elle se trouve
 * <u>Le sauvetage de Kara :</u> Dès que vous utilisez la Poussière Magique sur la painture
 * <u>Les compétences de Paul et Chrysaor (Will et Freedan) :</u> à chaque fois que vous obtenez une compétence chez Gaia, et lorsque vous avez utilisé le Joyau de Lumière et les 2 Joyaux des Ténèbres (Light Jewel et les 2 Dark Jewels)
-
-<p>Ce que le Tracker Automatique ne tracke pas encore :
-
-* L'utilisation des items
+* <u>Les statistiques de Will :</u> Dès que vous récupérez des orbes de stats en nettoyant une salle ou en utilisant les items qui augmentent les statistiques
 
 <p> Dans les parties ci-dessous vous trouverez toutes les explications pour utiliser le Tracker Automatique d'Items dans les différents cas possibles.
 
@@ -66,6 +65,26 @@ Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVid
 <img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
 <img src=https://www.dropbox.com/s/j59wfwmhlfqbfaw/ItemsAutotracker_BizHawk_Lua4.png?raw=1></img>
 <img src=https://www.dropbox.com/s/ssfn2z6g9chlcw4/ItemsAutotracker_BizHawk_Lua5.png?raw=1></img>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
+
+## RetroArch
+
+Vous pouvez télécharger RetroArch sur le site officiel : [RetroArch - Downloads](https://www.retroarch.com/?page=platforms)
+
+Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+
+Tout d'abord, l'autotracker n'est utilisable qu'avec les "cores" snes9x et bsnes. <b>Le core bsnes est vivement recommandé !</b>
+
+<ol>
+<li>Modifier le fichier "retroarch.cfg" et fixer la valeur suivante : <code>network_cmd_enable = "true"</code></li>
+<img src=?raw=1></img>
+<li>Démarrer QUsb2Snes, clic-droit sur l'icône dans la barre de notification et choisir "Périphériques > Enable RetroArch virtual device"</li>
+<img src=?raw=1></img>
+<li>Lancer RetroArch, charger le core Snes9x ou BSNES, et lancer le jeu randomisé.</li>
+<img src=?raw=1></img>
+<li>Démarrer EmoTracker et faire un clic-droit sur l'icone de robot et choisir "SNES > SD2SNES" (l'icone de robot d'EmoTracker passera au bleu)</li>
+<img src=?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 

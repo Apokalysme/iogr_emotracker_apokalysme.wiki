@@ -6,9 +6,12 @@
 2. [Hieroglyphs](#Hieroglyphs)
 3. [Abilities](#Abilities)
 4. Consumables
-5. [Objectives](#Objectives)
+5. (Statistics)(#Statistics)
+6. [Objectives](#Objectives)
 
-![Item Tracker Organization](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?raw=1)
+![Item Tracker Full Organization](https://www.dropbox.com/s/48xchofmgvdw5f1/ItemTracker_Organisation-Full.png?raw=1)
+![Item Tracker Compact Organization](https://www.dropbox.com/s/dui2lnyjsr3kwcr/ItemTracker_Organisation-Compact.png?raw=1)
+![Item Tracker Classic Organization](https://www.dropbox.com/s/kaox8hg0ygpwj6s/ItemTracker_Organisation.png?raw=1)
 
 ## The items
 
@@ -81,6 +84,16 @@
 <p>Will's Psycho Dash and Freedan's Dark Friar can be powered up by finding the Light Jewel and the two Dark Jewels respectively. Mark and unmark the power up on the appropriate icon with left and right clicks.
 
 ![Powered up Powers](https://www.dropbox.com/s/knotfotr8aj31d5/ItemTracker_ImprovedAbilities.png?raw=1)
+
+## Statistics
+
+<p>In Full and Classic Item Tracker, character statistics are markable by left-clicking (add 1 point) or right-clicking (remove 1 point).
+
+* Hit Points, maximum 40
+* Attack, maximum 10
+* Defense, maximum 10
+
+![Statistics](https://www.dropbox.com/s/nqksm2ak4o5ctwe/ItemTracker_Statistics.png?raw=1)
 
 ## Objectives
 
