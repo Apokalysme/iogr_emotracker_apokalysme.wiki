@@ -6,7 +6,7 @@
 2. [Hieroglyphs](#Hieroglyphs)
 3. [Abilities](#Abilities)
 4. Consumables
-5. (Statistics)(#Statistics)
+5. [Statistics](#Statistics)
 6. [Objectives](#Objectives)
 
 ![Item Tracker Full Organization](https://www.dropbox.com/s/48xchofmgvdw5f1/ItemTracker_Organisation-Full.png?raw=1)
