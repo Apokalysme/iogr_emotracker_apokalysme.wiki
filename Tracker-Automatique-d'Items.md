@@ -37,7 +37,7 @@
 * Vous pouvez trouver Snes9x-rr version 1.54 dans le dossier "C:\Program Files (x86)\EmoTracker\Connectors\snes9x"
 * Vous pouvez trouver les versions les plus récentes sur la [Page GitHub de Gocha](https://github.com/gocha/snes9x-rr/releases).
 
-<b><u>ATTENTION</u> : seule la version en 32bits est compatible avec le Tracking Automatique !!!</b>
+<b><u>ATTENTION</u> : seule la version en 32bits de Snes9x-rr est compatible avec le Tracking Automatique !!!</b>
 
 <ol>
 <li>Démarrer EmoTracker sur le Tracker d'Items</li>
