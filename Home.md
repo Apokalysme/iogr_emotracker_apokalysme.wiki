@@ -26,9 +26,11 @@ Pour ceux qui veulent tester les versions en développement / For those who want
 * [Tracker d'Items](Tracker-d'Items)
 * [Tracker Automatique d'Items](Tracker-Automatique-d'Items)
 * [Tracker sur Carte du Monde](Tracker-sur-Carte-du-Monde)
+* [FAQ et dépannage (bientôt)](FAQ-Fr)
 
 ## English pages
 
 * [Item Tracker](Item-Tracker)
 * [Items Autotracker](Items-Autotracker)
 * [World Map Tracker](World-Map-Tracker)
+* [FAQ and troubleshooting (soon)](FAQ-En)
