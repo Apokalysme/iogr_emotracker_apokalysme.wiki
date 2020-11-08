@@ -4,10 +4,11 @@
 
 0. [Présentation du Tracker Automatique d'Items](#presentation-du-tracker-automatique-d-items)
 1. [Snes9x-rr (LUA)](#snes9x-rr-LUA)
-2. [BizHawk](#bizhawk)
-3. [RetroArch](#retroarch)
-3. [SD2SNES](#sd2snes)
-4. [SNES Mini](#snes-mini)
+2. [Snes9x-rr (qusb2snes)](#snes9x-rr-qusb2snes)
+3. [BizHawk](#bizhawk)
+4. [RetroArch](#retroarch)
+5. [SD2SNES](#sd2snes)
+6. [SNES Mini](#snes-mini)
 
 ## Présentation du Tracker Automatique d'Items
 
@@ -50,6 +51,31 @@
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
+## Snes9x-rr (qusb2snes)
+
+<p>Le Tracker Automatique ne fonctionne qu'avec Snes9x-rr à partir de la version 1.54.
+
+<p>Voici où trouver les versions compatibles :
+
+* Vous pouvez trouver Snes9x-rr version 1.54 dans le dossier "C:\Program Files (x86)\EmoTracker\Connectors\snes9x"
+* Vous pouvez trouver les versions les plus récentes sur la [Page GitHub de Gocha](https://github.com/gocha/snes9x-rr/releases).
+
+<b><u>ATTENTION</u> : seule la version en 32bits de Snes9x-rr est compatible avec le Tracking Automatique !!!</b>
+
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+
+<ol>
+<li>Démarrer QUsb2Snes, clic-droit sur l'icône dans la barre de notification et choisir "Périphériques > Enable LUA bridge (Snes9x-rr/BizHawk)"</li>
+<img src=https://www.dropbox.com/s/cd48zdovuy7i0u4/ItemsAutotracker_Snes9x-rr_qusb2snes1.png?raw=1></img>
+<li>Lancer Snes9x-rr, et lancer le jeu randomisé.</li>
+<li>Démarrer le script LUA fourni par QUsb2Snes (vous devrez aller dans le dossier où vous avez décompressé QUsb2Snes)</li>
+<img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_Snes9x-rr_Lua1.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ml4srqacsrk8cei/ItemsAutotracker_Snes9x-rr_qusb2snes2.png?raw=1></img>
+<li>Démarrer EmoTracker et faire un clic-droit sur l'icone de robot et choisir "SNES > SD2SNES" (l'icone de robot d'EmoTracker passera au bleu)</li>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
+
 ## BizHawk
 
 Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
@@ -84,7 +110,7 @@ Tout d'abord, l'autotracker n'est utilisable qu'avec les "cores" snes9x et bsnes
 <li>Lancer RetroArch, charger le core Snes9x ou BSNES, et lancer le jeu randomisé.</li>
 <img src=?raw=1></img>
 <li>Démarrer EmoTracker et faire un clic-droit sur l'icone de robot et choisir "SNES > SD2SNES" (l'icone de robot d'EmoTracker passera au bleu)</li>
-<img src=?raw=1></img>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
