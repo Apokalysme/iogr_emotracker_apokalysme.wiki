@@ -3,11 +3,12 @@
 ## Summary
 
 0. [Introduction to Items Autotracker](#introduction-to-items-autotracker)
-1. [Snes9x-rr](#snes9x-rr)
-2. [BizHawk](#bizhawk)
-3. [RetroArch](#retroarch)
-4. [SD2SNES](#sd2snes)
-5. [SNES Mini](#snes-mini)
+1. [Snes9x-rr (LUA)](#snes9x-rr-LUA)
+2. [Snes9x-rr (qusb2snes)](#snes9x-rr-qusb2snes)
+3. [BizHawk](#bizhawk)
+4. [RetroArch](#retroarch)
+5. [SD2SNES](#sd2snes)
+6. [SNES Mini](#snes-mini)
 
 ## Introduction to Items Autotracker
 
@@ -27,7 +28,7 @@
 
 <p> In following sections, you'll find all informations about how to setup Items Autotracker in most of cases.
 
-## Snes9x-rr
+## Snes9x-rr (LUA)
 
 <p>Items Autotracker only works with version 1.54 and later of Snes9x-rr.
 
@@ -46,6 +47,31 @@
 <li>Start LUA script to connect emulator and EmoTracker (EmoTracker robot icon should become blue)</li>
 <img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_Snes9x-rr_Lua1.png?raw=1></img>
 <img src=https://www.dropbox.com/s/d15o1z2vlsspcxm/ItemsAutotracker_Snes9x-rr_Lua2.png?raw=1></img>
+<li>Items Autotracker is ready</li>
+</ol>
+
+## Snes9x-rr (qusb2snes)
+
+<p>Items Autotracker only works with version 1.54 and later of Snes9x-rr.
+
+<p>Where can you find all compatible versions :
+
+* You can find version 1.54 of Snes9x-rr in "C:\Program Files (x86)\EmoTracker\Connectors\snes9x"
+* You can find all latest versions on the [Gocha's GitHub Page](https://github.com/gocha/snes9x-rr/releases).
+
+<b><u>WARNING</u> : only 32 bits version of Snes9x-rr is compatible with Autotracking !!!</b>
+
+You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+
+<ol>
+<li>Start QUsb2Snes, right-clic tray icon and choose "Devices > Enable LUA bridge (Snes9x-rr/BizHawk)"</li>
+<img src=https://www.dropbox.com/s/cd48zdovuy7i0u4/ItemsAutotracker_Snes9x-rr_qusb2snes1.png?raw=1></img>
+<li>Launch Snes9x-rr and run your seeded ROM</li>
+<li>Start LUA script to connect emulator and QUsb2Snes (you need to go in directory where you unzipped QUsb2Snes)</li>
+<img src=https://www.dropbox.com/s/kav8n44iz3yy07f/ItemsAutotracker_Snes9x-rr_Lua1.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ml4srqacsrk8cei/ItemsAutotracker_Snes9x-rr_qusb2snes2.png?raw=1></img>
+<li>Start EmoTracker and right-clic autotracker and choose "SNES > SD2SNES" (EmoTracker robot icon should become blue)</li>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
 <li>Items Autotracker is ready</li>
 </ol>
 
@@ -78,12 +104,12 @@ First of all, you can only use autotracker with snes9x and bsnes cores. <b>bsnes
 <ol>
 <li>Edit "retroarch.cfg" file and set <code>network_cmd_enable = "true"</code></li>
 <img src=?raw=1></img>
-<li>Start QUsb2Snes, right-clic tray icon and "Devices > Enable RetroArch virtual device"</li>
+<li>Start QUsb2Snes, right-clic tray icon and choose "Devices > Enable RetroArch virtual device"</li>
 <img src=?raw=1></img>
 <li>Launch RetroArch, setup Snes9x or BSNES core, and run your seeded ROM</li>
 <img src=?raw=1></img>
 <li>Start EmoTracker and right-clic autotracker and choose "SNES > SD2SNES" (EmoTracker robot icon should become blue)</li>
-<img src=?raw=1></img>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
 <li>Items Autotracker is ready</li>
 </ol>
 
