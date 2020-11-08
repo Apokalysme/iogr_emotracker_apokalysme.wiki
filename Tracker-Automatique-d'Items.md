@@ -3,7 +3,7 @@
 ## Sommaire
 
 0. [Présentation du Tracker Automatique d'Items](#presentation-du-tracker-automatique-d-items)
-1. [Snes9x-rr](#snes9x-rr)
+1. [Snes9x-rr (LUA)](#snes9x-rr-LUA)
 2. [BizHawk](#bizhawk)
 3. [RetroArch](#retroarch)
 3. [SD2SNES](#sd2snes)
@@ -28,7 +28,7 @@
 
 <p> Dans les parties ci-dessous vous trouverez toutes les explications pour utiliser le Tracker Automatique d'Items dans les différents cas possibles.
 
-## Snes9x-rr
+## Snes9x-rr (LUA)
 
 <p>Le Tracker Automatique ne fonctionne qu'avec Snes9x-rr à partir de la version 1.54.
 
