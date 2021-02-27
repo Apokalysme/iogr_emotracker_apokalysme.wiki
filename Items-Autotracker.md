@@ -141,7 +141,11 @@
 
 <p>You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-<p>First of all, you can only use autotracker with snes9x and bsnes cores. <b>bsnes core is strongly recommanded !</b>
+<b><u>WARNING</u> : For this setup to work, you'll need to use
+<ol>
+<li>SNes9x core or BSNES cores (Mercury balanced or accuracy are recommended) !</li>
+<li>It seems 0.7.18 version of QUsb2Snes doesn't work, feel free to test other versions</li>
+</ol>
 
 <ol>
 <li>Edit "retroarch.cfg" file and set <code>network_cmd_enable = "true"</code></li>
@@ -184,7 +188,7 @@
 
 <p>You can download QUsb2Snes on Skarsnik's GitHub page : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-<p>Here is the recommended version of QUsb2Snes : [Release v0.7.8 . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases/tag/v0.7.8)
+<p>Here is the recommended version of QUsb2Snes (feel free to test latest versions) : [Release v0.7.8 . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases/tag/v0.7.8)
 
 <p>You can download Hakchi2 CE on Team Shinkansen GitHub page : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
