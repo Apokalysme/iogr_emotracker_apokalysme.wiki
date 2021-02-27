@@ -5,10 +5,11 @@
 0. [Présentation du Tracker Automatique d'Items](#presentation-du-tracker-automatique-d-items)
 1. [Snes9x-rr (LUA)](#snes9x-rr-LUA)
 2. [Snes9x-rr (qusb2snes)](#snes9x-rr-qusb2snes)
-3. [BizHawk](#bizhawk)
-4. [RetroArch](#retroarch)
-5. [SD2SNES](#sd2snes)
-6. [SNES Mini](#snes-mini)
+3. [BizHawk - LUA](#bizhawk-lua)
+4. [BizHawk - QUsb2Snes](#bizhawk-qusb2snes)
+5. [RetroArch](#retroarch)
+6. [SD2SNES](#sd2snes)
+7. [SNES Mini](#snes-mini)
 
 ## Présentation du Tracker Automatique d'Items
 
@@ -76,16 +77,26 @@
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
-## BizHawk
+## BizHawk - LUA
 
-Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
+<p>Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
+
+<b><u>ATTENTION</u> : Pour que le LUA fonctionne, vous devrez obligatoirement utiliser
+<ol>
+<li>Une version de Bizhawk compatible avec le Crowd Control (2.3.0, 2.3.1, et 2.4.2) !</li>
+<li>Un coeur BSNES (Mercury balanced ou accuracy sont recommandés) !</li>
+</ol>
+</b>
 
 <ol>
 <li>Démarrer EmoTracker sur le Tracker d'Items</li>
 <li>Activer le LUA dans EmoTracker en faisant un clic-droit sur l'icone de robot (l'icone deviendra jaune)</li>
 <img src=https://www.dropbox.com/s/mz1r0aliyjhnhwy/ItemsAutotracker_EmoTrackerStartLua.png?raw=1></img>
-<li>Démarrer l'émulateur BizHawk, configurer le Core BSNES, puis démarrer la seed</li>
+<li>Démarrer l'émulateur BizHawk, configurer le Core BSNES</li>
 <img src=https://www.dropbox.com/s/x0lzilhpcfijbs1/ItemsAutotracker_BizHawk_Lua1.png?raw=1></img>
+<li>Aller dans "Config", puis "Customize". Dans l'onglet "advanced", sélectionner "Lua+LuaInterface" et redémarrer Bizhawk pour appliquer la modification</li>
+<img src=https://www.dropbox.com/s/l1lopm5kwlzrmcw/ItemsAutotracker_BizHawk_LuaConfig.png?raw=1></img>
+<li>Lancer la seed</li>
 <li>Démarrer le script LUA pour la connexion avec EmoTracker (l'icone de robot d'EmoTracker passera au bleu)</li>
 <img src=https://www.dropbox.com/s/as0g9ng6fr6f41e/ItemsAutotracker_BizHawk_Lua2.png?raw=1></img>
 <img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
@@ -94,13 +105,44 @@ Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVid
 <li>Le Tracker Automatique d'Items est prêt</li>
 </ol>
 
+## BizHawk - QUsb2Snes
+
+<p>Vous pouvez trouver BizHawk sur le GitHub du projet BizHawk : [Releases . TASVideos/BizHawk](https://github.com/TASVideos/BizHawk/releases)
+
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+
+<b><u>ATTENTION</u> : Pour que cela fonctionne vous devrez obligatoirement utiliser
+<ol>
+<li>Un coeur BSNES (Mercury balanced ou accuracy sont recommandés) !</li>
+<li>La plupart des versions de BizHawk devraient fonctionner avec QUsb2Snes</li>
+</ol>
+
+<ol>
+<li>Démarrer EmoTracker sur le Tracker d'Items</li>
+<li>Démarrer QUsb2Snes, clic-droit sur l'icône dans la barre de notification et choisir "Périphériques > Enable LUA bridge (Snes9x-rr/BizHawk)"</li>
+<img src=https://www.dropbox.com/s/cd48zdovuy7i0u4/ItemsAutotracker_Snes9x-rr_qusb2snes1.png?raw=1></img>
+<li>Démarrer l'émulateur BizHawk, configurer le Core BSNES</li>
+<img src=https://www.dropbox.com/s/x0lzilhpcfijbs1/ItemsAutotracker_BizHawk_Lua1.png?raw=1></img>
+<li>Aller dans "Config", puis "Customize". Dans l'onglet "advanced", sélectionner "Lua+LuaInterface" et redémarrer Bizhawk pour appliquer la modification</li>
+<img src=https://www.dropbox.com/s/l1lopm5kwlzrmcw/ItemsAutotracker_BizHawk_LuaConfig.png?raw=1></img>
+<li>Lancer la seed</li>
+<li>Démarrer le script LUA suivant pour la connexion de BizHawk avec QUsb2Snes</li>
+<img src=https://www.dropbox.com/s/as0g9ng6fr6f41e/ItemsAutotracker_BizHawk_Lua2.png?raw=1></img>
+<img src=https://www.dropbox.com/s/4yz3o4wp0q2r8iy/ItemsAutotracker_BizHawk_Lua3.png?raw=1></img>
+<img src=https://www.dropbox.com/s/uor05qhd57qc0pl/ItemsAutotracker_BizHawk_Lua4-2.png?raw=1></img>
+<img src=https://www.dropbox.com/s/ssfn2z6g9chlcw4/ItemsAutotracker_BizHawk_Lua5.png?raw=1></img>
+<li>Démarrer EmoTracker et faire un clic-droit sur l'icone de robot et choisir "SNES > SD2SNES" (l'icone de robot d'EmoTracker passera au bleu)</li>
+<img src=https://www.dropbox.com/s/082aqarqnyz4b3g/ItemsAutotracker_EmoTrackerStartSD2SNES.png?raw=1></img>
+<li>Le Tracker Automatique d'Items est prêt</li>
+</ol>
+
 ## RetroArch
 
-Vous pouvez télécharger RetroArch sur le site officiel : [RetroArch - Downloads](https://www.retroarch.com/?page=platforms)
+<p>Vous pouvez télécharger RetroArch sur le site officiel : [RetroArch - Downloads](https://www.retroarch.com/?page=platforms)
 
-Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-Tout d'abord, l'autotracker n'est utilisable qu'avec les "cores" snes9x et bsnes. <b>Le core bsnes est vivement recommandé !</b>
+<p>Tout d'abord, l'autotracker n'est utilisable qu'avec les "cores" snes9x et bsnes. <b>Le core bsnes est vivement recommandé !</b>
 
 <ol>
 <li>Modifier le fichier "retroarch.cfg" et fixer la valeur suivante : <code>network_cmd_enable = "true"</code></li>
@@ -116,11 +158,11 @@ Tout d'abord, l'autotracker n'est utilisable qu'avec les "cores" snes9x et bsnes
 
 ## SD2SNES
 
-Vous pouvez télécharger SD2SNes sur le site du projet : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
+<p>Vous pouvez télécharger SD2SNes sur le site du projet : [Downloads - project sd2snes](https://sd2snes.de/blog/downloads)
 
-Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
+<p>Vous pouvez télécharger USB2SNes sur le GitHub de RedGuyyyy : [Releases . RedGuyyyy/sd2snes](https://github.com/RedGuyyyy/sd2snes/releases)
 
-Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
 <p>Sur votre carte SD, suivez les étapes suivantes :
 <ol>
@@ -142,11 +184,11 @@ Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skar
 
 ## SNES Mini
 
-Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
+<p>Vous pouvez télécharger QUsb2Snes sur le GitHub de Skarsnik : [Releases . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases)
 
-Voici la version recommandée de QUsb2Snes à utiliser : [Release v0.7.8 . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases/tag/v0.7.8)
+<p>Voici la version recommandée de QUsb2Snes à utiliser : [Release v0.7.8 . Skarsnik/QUsb2snes](https://github.com/Skarsnik/QUsb2snes/releases/tag/v0.7.8)
 
-Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
+<p>Vous pouvez télécharger Hakchi2 CE sur le GitHub de la Team Shinkansen : [Releases . TeamShinkansen/hakchi2](https://github.com/TeamShinkansen/hakchi2/releases)
 
 <ol>
 <li>Téléchargez qSD2SNES, qui émule votre SNES mini comme SD2SNES</li>
